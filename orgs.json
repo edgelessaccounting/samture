@@ -1,0 +1,13 @@
+{
+  "_help": "One entry per Zoho Books organization. 'credentials' is the prefix of the GitHub secrets to use: ZOHO -> ZOHO_CLIENT_ID, ZOHO_CLIENT_SECRET, ZOHO_REFRESH_TOKEN. Orgs reachable by the same Zoho user can share one prefix. 'dc' is the Zoho data centre: com, eu, in, com.au, jp, ca, sa.",
+  "staleAfterDays": 4,
+  "orgs": [
+    {
+      "name": "CLIENT NAME",
+      "organizationId": "CLIENT_BOOKS_ORG_ID",
+      "dc": "com",
+      "credentials": "ZOHO",
+      "currencies": ["EUR"]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "cbuae-rate",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "scrape": "node scrape.js",
+    "push": "node push.js",
+    "test": "node test.js && node test-push.js"
+  },
+  "dependencies": {
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "playwright": "^1.45.0"
+  }
+}
