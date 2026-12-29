@@ -3,8 +3,8 @@
   "staleAfterDays": 4,
   "orgs": [
     {
-      "name": "CLIENT NAME",
-      "organizationId": "CLIENT_BOOKS_ORG_ID",
+      "name": "Samture",
+      "organizationId": "928227704",
       "dc": "com",
       "credentials": "ZOHO",
       "currencies": ["EUR"]
